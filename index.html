@@ -142,8 +142,8 @@
   }
   
   .card.p1{background:linear-gradient(135deg, var(--card1), #c39bff);}
-  .card.p2{background:linear-gradient(135deg, var(--card2), #ff9f2b);}
-  .card.p3{background:linear-gradient(135deg, var(--card3), #ff7f6b);}
+  .card.p2{background:linear-gradient(135deg, var(--card2), #c6a2c1);}
+  .card.p3{background:linear-gradient(135deg, var(--card3), #a756ab);}
   
   .density{margin-top:8px;}
   .density h3{margin:12px 0 8px; font-size:18px;}
@@ -151,8 +151,7 @@
   .bars{display:flex; flex-direction:column; gap:10px;}
   .bar-row{display:flex; gap:12px; align-items:center;}
   .bar-row .letter{width:26px; text-align:center; font-weight:700; color:var(--muted);}
-  .bar-row .bar{flex:1; height:10px; background:rgba(255,255,255,0.05); border-radius:6px; position:relative; overflow:hidden;}
-  .bar-row .bar > span{position:absolute; left:0; top:0; bottom:0; width:0%; border-radius:6px; background:linear-gradient(90deg,var(--accent), rgba(178,137,255,0.6));}
+
   .bar-row .pct{width:74px; text-align:right; color:var(--muted); font-size:13px;}
   
   .meta {
@@ -186,7 +185,7 @@
     width:28px;
     height:28px;
     border-radius:6px;
-    background:linear-gradient(135deg,var(--accent), #ff7fda);
+    background:linear-gradient(135deg,var(--accent), #f9b7e7);
     display:inline-block;
   }
 
@@ -212,7 +211,7 @@
 <body>
   <div class="container" role="main">
     <div class="top-row">
-      <div class="logo"><span class="dot" aria-hidden="true"></span>Character Counter</div>
+      <div class="logo"><span class="dot" aria-hidden="true"></span><i>Character Counter</i></div>
     </div>
     <h1>Analyze your text<br/>in real-time.</h1>
     <div class="intro">Start typing below.</div>
@@ -310,8 +309,8 @@ function NombreLetres(text) {
     barRow.className = "bar-row";
     barRow.innerHTML = `
       <div class="letter">${letter}</div>
-      <div class="bar"><span style="width:${percent}%;"></span></div>
-      <div class="pct">${count} (${percent}%)</div>
+  
+      <div class="pct">${count} </div>
     `;
     letterBars.appendChild(barRow);
   }
